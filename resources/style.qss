@@ -1,0 +1,424 @@
+/* ============================================================
+   style.qss  -  リネームアプリ ダークテーマスタイルシート
+   役割: アプリ全体の外観をダークモードで統一する
+   ============================================================ */
+
+/* === グローバル設定 === */
+QWidget {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: "Yu Gothic UI", "Meiryo UI", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #1e1e2e;
+}
+
+/* === メインウィンドウ ステータスバー === */
+QStatusBar {
+    background-color: #181825;
+    color: #a6adc8;
+    border-top: 1px solid #313244;
+    padding: 2px 8px;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+/* === ツールバー === */
+QToolBar {
+    background-color: #181825;
+    border-bottom: 1px solid #313244;
+    padding: 4px 8px;
+    spacing: 6px;
+}
+
+QToolBar QToolButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+QToolBar QToolButton:hover {
+    background-color: #45475a;
+    border-color: #89b4fa;
+}
+
+QToolBar QToolButton:pressed {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+QToolBar QToolButton:disabled {
+    background-color: #1e1e2e;
+    color: #585b70;
+    border-color: #313244;
+}
+
+/* === スプリッター === */
+QSplitter::handle {
+    background-color: #313244;
+    width: 2px;
+    height: 2px;
+}
+
+QSplitter::handle:hover {
+    background-color: #89b4fa;
+}
+
+/* === グループボックス === */
+QGroupBox {
+    border: 1px solid #313244;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding: 10px 8px 8px 8px;
+    font-weight: bold;
+    color: #89b4fa;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 12px;
+    top: -2px;
+    padding: 0 6px;
+    background-color: #1e1e2e;
+}
+
+/* === テーブルウィジェット（ファイルリスト） === */
+QTableWidget {
+    background-color: #181825;
+    alternate-background-color: #1e1e2e;
+    gridline-color: #313244;
+    border: 1px solid #313244;
+    border-radius: 6px;
+    selection-background-color: #313244;
+    selection-color: #cdd6f4;
+    outline: none;
+}
+
+QTableWidget::item {
+    padding: 4px 8px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #45475a;
+    color: #cdd6f4;
+}
+
+QTableWidget::item:hover {
+    background-color: #2d2d3f;
+}
+
+QHeaderView::section {
+    background-color: #181825;
+    color: #a6adc8;
+    border: none;
+    border-bottom: 1px solid #313244;
+    border-right: 1px solid #313244;
+    padding: 6px 8px;
+    font-weight: bold;
+}
+
+QHeaderView::section:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+QHeaderView::section:checked {
+    color: #89b4fa;
+}
+
+/* === タブウィジェット === */
+QTabWidget::pane {
+    border: 1px solid #313244;
+    border-radius: 6px;
+    background-color: #181825;
+}
+
+QTabBar::tab {
+    background-color: #1e1e2e;
+    color: #a6adc8;
+    padding: 6px 14px;
+    border: 1px solid #313244;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #181825;
+    color: #89b4fa;
+    border-bottom: 2px solid #89b4fa;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+/* === ラインエディット（テキスト入力） === */
+QLineEdit {
+    background-color: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 6px 10px;
+    selection-background-color: #89b4fa;
+    selection-color: #1e1e2e;
+}
+
+QLineEdit:focus {
+    border-color: #89b4fa;
+    background-color: #1e1e2e;
+}
+
+QLineEdit:disabled {
+    background-color: #181825;
+    color: #585b70;
+    border-color: #313244;
+}
+
+/* === スピンボックス === */
+QSpinBox {
+    background-color: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 5px 8px;
+}
+
+QSpinBox:focus {
+    border-color: #89b4fa;
+}
+
+QSpinBox::up-button, QSpinBox::down-button {
+    background-color: #313244;
+    border: none;
+    border-radius: 3px;
+    width: 16px;
+}
+
+QSpinBox::up-button:hover, QSpinBox::down-button:hover {
+    background-color: #45475a;
+}
+
+/* === コンボボックス（ドロップダウン） === */
+QComboBox {
+    background-color: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 5px 10px;
+    min-width: 80px;
+}
+
+QComboBox:focus {
+    border-color: #89b4fa;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 6px solid #a6adc8;
+    width: 0;
+    height: 0;
+    margin-right: 6px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    selection-background-color: #313244;
+    selection-color: #cdd6f4;
+}
+
+/* === チェックボックス === */
+QCheckBox {
+    spacing: 8px;
+    color: #cdd6f4;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    background-color: #181825;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #89b4fa;
+    border-color: #89b4fa;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #89b4fa;
+}
+
+/* === プッシュボタン === */
+QPushButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 7px 16px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: #45475a;
+    border-color: #89b4fa;
+    color: #cdd6f4;
+}
+
+QPushButton:pressed {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    border-color: #89b4fa;
+}
+
+QPushButton:disabled {
+    background-color: #1e1e2e;
+    color: #585b70;
+    border-color: #313244;
+}
+
+/* === 適用ボタン（アクセントカラー） === */
+QPushButton#renameBtn, QPushButton#previewBtn {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton#renameBtn:hover, QPushButton#previewBtn:hover {
+    background-color: #b4d0ff;
+}
+
+QPushButton#renameBtn:pressed, QPushButton#previewBtn:pressed {
+    background-color: #74a8f0;
+}
+
+/* === テキストエディット（ログ） === */
+QTextEdit {
+    background-color: #11111b;
+    color: #cdd6f4;
+    border: 1px solid #313244;
+    border-radius: 6px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 12px;
+    padding: 4px;
+}
+
+/* === ドックウィジェット（ログパネル） === */
+QDockWidget {
+    color: #cdd6f4;
+    titlebar-close-icon: none;
+}
+
+QDockWidget::title {
+    background-color: #181825;
+    padding: 6px 10px;
+    border-bottom: 1px solid #313244;
+    font-weight: bold;
+    color: #89b4fa;
+}
+
+/* === スクロールバー === */
+QScrollBar:vertical {
+    background-color: #181825;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #45475a;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #585b70;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background-color: #181825;
+    height: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #45475a;
+    border-radius: 5px;
+    min-width: 30px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #585b70;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* === ラベル === */
+QLabel#selectedLabel {
+    color: #a6adc8;
+    font-size: 12px;
+    padding: 4px;
+}
+
+QLabel#responseTimeLabel {
+    color: #a6e3a1;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+}
+
+/* === プレビューダイアログ === */
+QLabel#previewHeader {
+    font-size: 15px;
+    font-weight: bold;
+    color: #89b4fa;
+    padding: 4px;
+}
+
+QLabel#previewSummary {
+    color: #a6adc8;
+    font-size: 12px;
+    padding: 2px 4px;
+}
+
+/* === ログカウントラベル === */
+QLabel#logCountLabel {
+    color: #a6adc8;
+    font-size: 12px;
+}
+
+/* === ツールチップ === */
+QToolTip {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
